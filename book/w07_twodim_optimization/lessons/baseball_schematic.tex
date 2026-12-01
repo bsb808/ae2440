@@ -1,0 +1,59 @@
+% Schematic of the baseball in flight, for lesson_two_dimensions.m.
+% Build with ~/.claude/skills/block-diagram/build.sh baseball_schematic.tex
+% The trajectory is the simulated one (drag included) for the lesson's parameters and initial state [0; 30; 1; 40]. One unit is one meter.
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc, arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+    x=0.1cm, y=0.1cm,
+    >={Latex[length=1.5mm, width=1.2mm]}, thick,
+    axis/.style = {->, thick},
+    path/.style = {thin, dashed, black!55},
+    proj/.style = {thin, densely dotted, black!60},
+    comp/.style = {->, thin},
+    force/.style = {->, very thick},
+    ball/.style = {draw, circle, fill=white, inner sep=0pt, minimum size=1.6mm},
+  ]
+
+  % Axes
+  \draw[axis] (-6,0) -- (136,0) node[right] {$x$};
+  \draw[axis] (0,-5) -- (0,66) node[above] {$y$};
+
+  % Simulated trajectory
+  \draw[path] plot[smooth] coordinates {
+    (0.00,1.00) (4.41,6.77) (8.64,12.10) (12.73,17.01) (16.67,21.54) (20.48,25.71) (24.18,29.53) (27.77,33.02) (31.26,36.20) (34.67,39.09) (37.99,41.68) (41.23,44.00) (44.41,46.05) (47.52,47.83) (50.57,49.37) (53.56,50.65) (56.50,51.70) (59.39,52.51) (62.23,53.08) (65.02,53.43) (67.78,53.55) (70.49,53.46) (73.15,53.14) (75.78,52.61) (78.37,51.87) (80.92,50.92) (83.43,49.77) (85.90,48.41) (88.33,46.86) (90.73,45.12) (93.08,43.18) (95.39,41.06) (97.66,38.76) (99.89,36.29) (102.07,33.64) (104.22,30.82) (106.32,27.85) (108.37,24.71) (110.39,21.42) (112.36,17.99) (114.28,14.42) (116.16,10.71) (118.00,6.87) (119.79,2.90) (121.04,0)};
+
+  % Ball in flight, at t = 1.2 s
+  \coordinate (B) at (31.26,36.20);
+
+  % Position of the ball, projected onto the axes
+  \draw[proj] (B) -- (31.26,0);
+  \draw[proj] (B) -- (0,36.20);
+  \node[below] at (31.26,0) {$x(t)$};
+  \node[left] at (0,36.20) {$y(t)$};
+
+  % Velocity and its components
+  \draw[comp] (B) -- ++(15.0,0) node[below, pos=0.7] {$v_x$};
+  \draw[comp] (B) -- ++(0,13.2) node[left, pos=0.75] {$v_y$};
+  \draw[->] (B) -- ++(41.3:20) node[above right, inner sep=1pt] {$\mathbf{v}$};
+
+  % Forces
+  \draw[force] (B) -- ++(221.3:13) node[below left, inner sep=1pt] {$\mathbf{F}_d$};
+  \draw[force] (B) -- ++(0,-15) node[right] {$\mathbf{F}_g$};
+
+  \node[ball] at (B) {};
+
+  % Launch
+  \coordinate (S) at (0,1);
+  \draw[->] (S) -- ++(53.13:17) node[left, inner sep=3pt] {$\mathbf{v}_0$};
+  \node[ball] at (S) {};
+  \node[above left, inner sep=3pt] at (S) {$y_0$};
+
+  % Landing
+  \fill (121.04,0) circle[radius=0.7];
+  \node[below] at (121.04,0) {landing, $y = 0$};
+
+\end{tikzpicture}
+\end{document}

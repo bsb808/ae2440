@@ -216,7 +216,7 @@ If you are unfamiliar with matrix arithmetic (rows and columns, addition, multip
 **Tuesday:** Two dimensions
 
 - Before class: Read Chapter 13, Two Dimensions: [Textbook](resources/textbook.qmd)
-- Example: [baseball_statespace3.m]({{< var repo_blob >}}/book/w07_twodim_optimization/lessons/baseball_statespace3.m), a baseball with drag as a four-element state vector, stopped by a landing event
+- Lesson: [lesson_two_dimensions.m]({{< var repo_blob >}}/book/w07_twodim_optimization/lessons/lesson_two_dimensions.m)
 
 **Wednesday:** Anonymous functions: parameterizing rate functions
 
