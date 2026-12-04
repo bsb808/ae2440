@@ -42,7 +42,7 @@ Class meets {{< var meeting >}}. Assignments are due Fridays at 1700 via Sakai.
 |  | Tue 1 Dec | Two dimensions | [<i class="bi bi-book" aria-label="Reading"></i> Ch 13](resources/textbook.qmd "Read Chapter 13, Two Dimensions") | [<i class="bi bi-card-list" aria-label="Week details"></i>](#week-10 "Reading and lesson") |  |
 |  | Wed 2 Dec | Anonymous functions: parameterizing rate functions |  | [<i class="bi bi-card-list" aria-label="Week details"></i>](#week-10 "Lessons") |  |
 |  | Thu 3 Dec | Work on Assignment 7 |  |  | [<i class="bi bi-pencil-square" aria-label="Assignment"></i>](assignments.qmd "Assignments") A7 (Fri 4 Dec) |
-| [11](#week-11) | 7–10 Dec | Interpolation, Curve Fitting and Regression ^#^ | [<i class="bi bi-book" aria-label="Reading"></i> Ch 15](resources/textbook.qmd "Read Chapter 15, Interpolation, Curve Fitting, and Regression") | [<i class="bi bi-card-list" aria-label="Week details"></i>](#week-11 "Lessons") | [<i class="bi bi-pencil-square" aria-label="Assignment"></i>](assignments.qmd "Assignments") A9 (Fri 11 Dec) |
+| [11](#week-11) | 7–10 Dec | Interpolation, Curve Fitting and Regression ^#^ | [<i class="bi bi-book" aria-label="Reading"></i> Ch 15](resources/textbook.qmd "Read Chapter 15, Interpolation, Curve Fitting, and Regression") | [<i class="bi bi-card-list" aria-label="Week details"></i>](#week-11 "Lessons") | [<i class="bi bi-pencil-square" aria-label="Assignment"></i>](assignments.qmd "Assignments") A8 (Fri 11 Dec) |
 :::
 
 ::: {.small}

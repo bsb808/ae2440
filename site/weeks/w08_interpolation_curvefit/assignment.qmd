@@ -1,0 +1,34 @@
+---
+title: "Assignment 8: Interpolation, Curve Fitting and Regression"
+---
+
+Submit via [Sakai]({{< var sakai_url >}}). Textbook: Chapter 15 ([Textbook](../../resources/textbook.qmd)).
+
+## Introductory Notes
+
+Previous assignments started with engineering models to simulation (solve).   Here we are introducing a few useful tools for analyzing data that comes from experiments or measurements.
+
+*  *Interpolation* estimates a value between the samples and passes through every data point. 
+*  *Curve fitting* and *regression* find the parameters of a model that summarizes the data.
+
+
+## Exercise 1: Projectile Trajectory
+
+A small rocket is tracked by a noisy radar. The physics says its altitude is a quadratic function of time, so a second-order polynomial fit with `polyfit` is also a fit of the physical model. You will fit the data, interpret the three polynomial coefficients as the initial altitude, the initial velocity and the gravitational acceleration, and use the fitted model to estimate the peak altitude.
+
+The prototype live script [projectile_polyfit.m]({{< var repo_blob >}}/book/w08_interpolation_curvefit/assign/projectile_polyfit.m) defines the exercise. Submit `projectile_polyfit.m`.
+
+## Exercise 2: Stress-Strain
+
+The [Ramberg-Osgood equation](https://en.wikipedia.org/wiki/Ramberg%E2%80%93Osgood_relationship) models the stress-strain curve of a metal through and beyond its yield point. One of its parameters is an exponent, so the model is nonlinear with respect to its parameters and `polyfit` does not apply. You will write the model as a function, fit it to tensile-test data with `nlinfit` starting from an initial guess, and plot the fitted model against the data.
+
+The prototype live script [stress_strain.m]({{< var repo_blob >}}/book/w08_interpolation_curvefit/assign/stress_strain.m) defines the exercise. Submit `stress_strain.m`.
+
+`nlinfit` is part of the Statistics and Machine Learning Toolbox. If MATLAB reports that `nlinfit` is undefined, install the toolbox with the Add-On Explorer (Home tab, Add-Ons).
+
+### Submit and Verify
+
+Submit two `.m` files:
+
+- Exercise 1: `projectile_polyfit.m`
+- Exercise 2: `stress_strain.m`

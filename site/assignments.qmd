@@ -15,6 +15,7 @@ Assignments are typically due Fridays at 1700 and are submitted through [Sakai](
 | [Assignment 5](weeks/w05_funcvectors_odes/assignment.qmd) | Solving First-Order Ordinary Differential Equations | [coffee_soln.m](weeks/w05_funcvectors_odes/files/coffee_soln.m){download="coffee_soln.m"} · [ballistic_soln.m](weeks/w05_funcvectors_odes/files/ballistic_soln.m){download="ballistic_soln.m"} · [euler.m](weeks/w05_funcvectors_odes/files/euler.m){download="euler.m"} |  |
 | [Assignment 6](weeks/w06_matrices_secondorder/assignment.qmd) | Matrices and Systems of ODEs | [matrix_basics_soln.m](weeks/w06_matrices_secondorder/files/matrix_basics_soln.m){download="matrix_basics_soln.m"} · [lorenz_soln.m](weeks/w06_matrices_secondorder/files/lorenz_soln.m){download="lorenz_soln.m"} |  |
 | [Assignment 7](weeks/w07_twodim_optimization/assignment.qmd) | Higher-Order ODEs and Two Dimensions | [pendulum_soln.m](weeks/w07_twodim_optimization/files/pendulum_soln.m){download="pendulum_soln.m"} · [range_table_soln.m](weeks/w07_twodim_optimization/files/range_table_soln.m){download="range_table_soln.m"} |  |
+| [Assignment 8](weeks/w08_interpolation_curvefit/assignment.qmd) | Interpolation, Curve Fitting and Regression |  |  |
 
 
 
