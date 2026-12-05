@@ -13,7 +13,14 @@ strain_exp = [0, 0.002381, 0.003749, 0.005235, 0.007632, ...
 % Stress (MPa)
 stress_exp = [0, 500, 550, 600, 660, 720, 780, 840, 900];
 %[text] Plot the data, with markers only. By convention,  a stress-strain curve has strain on the horizontal axis;  and stress on the vertical axis.
-% Your code here.
+figure
+clf
+plot(strain_exp, stress_exp, 'ro', "DisplayName","Data");
+hold on
+xlabel("Strain (mm/mm)")
+ylabel("Stress (MPa)")
+legend("show", Location="northwest")
+grid on
 %%
 %[text] ## The Ramberg-Osgood Model
 %[text] Young's modulus is known for this material,
